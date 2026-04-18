@@ -1,0 +1,70 @@
+RAPPORT D'INSTRUCTION PERCEPTIVE LYNX_ARGOS
+Référence document : LA-2024-0047
+Image analysée : Earthrise, photographie AS08-14-2383, NASA/William Anders, 24 décembre 1968
+Format source : Tirage argentique numérisé, 3000×3000 px, ratio 1:1
+Date d'instruction : 14 novembre 2024
+Niveau de confidentialité : Standard
+
+
+BLOC 1 — DESCRIPTION NEUTRE ET EFFETS PERCEPTIFS
+
+1.1 Inventaire des éléments visuels
+
+Le champ visuel se compose de deux zones chromatiquement distinctes. La zone inférieure occupe approximativement 35% de la surface totale : elle présente une masse sphérique partielle, à dominante gris-beige, de texture granulaire homogène, sans contour net à la jonction avec la zone supérieure. La zone supérieure constitue un fond uniforme noir absolu (valeur L* ≈ 0 dans l'espace CIELab), dépourvu de toute variation texturale perceptible à l'œil nu.
+
+En position médiane-haute, légèrement décentrée vers la droite du champ (position angulaire estimée : 55° depuis l'axe vertical), un objet sphérique partiellement visible présente une surface bicolore : blanc-bleu lumineux sur approximativement 60% de sa surface visible, brun-ocre sur les 40% restants. Cet objet occupe 18% de la hauteur totale du cadre.
+
+1.2 Effets perceptifs produits
+
+Structuration du regard : L'œil est conduit en premier lieu vers l'objet lumineux en position haute-droite, en raison du différentiel de luminance maximal entre cet objet (L* ≈ 85) et le fond (L* ≈ 0). La masse grise inférieure constitue un plan d'appui secondaire qui stabilise la lecture verticale du champ.
+
+Effets de profondeur : L'absence de gradient atmosphérique et d'indices monoculaires de profondeur (absence de chevauchement, de texture gradient, de perspective linéaire) produit un effet de planéité paradoxale : les deux masses sont perçues comme également distantes du point de vue, malgré leur différence d'échelle apparente.
+
+Effets chromatiques : Le contraste simultané entre le noir du fond et le blanc-bleu de l'objet central produit un renforcement perceptif de la saturation des bleus. Les plages ocre-brun de la surface terrestre atténuent localement cet effet de saturation.
+
+Effets de stabilité/instabilité : La composition présente une tension entre deux forces perceptives contraires : la masse inférieure génère un effet d'ancrage (poids visuel bas), tandis que la position décentrée de l'objet lumineux introduit un déséquilibre dynamique orienté vers le haut-droit. Cet état de tension n'est pas résolu dans le cadre.
+
+Effets de limite : Les deux masses principales sont tronquées par le bord cadre (masse lunaire en bas, objet terrestre en haut-droite). Cette troncature produit un effet de continuation implicite : le champ visuel est perçu comme un extrait d'un ensemble plus vaste non représenté.
+
+
+BLOC 2 — RAPPORT D'EXPLOITATION CONTEXTUALISÉ
+
+2.1 Contexte de production et de diffusion
+
+Image produite dans le cadre de la mission Apollo 8, première mission habitée en orbite lunaire. Photographiée par l'astronaute William Anders lors d'une orbite lunaire, sans composition préméditée selon les sources historiques disponibles. Première diffusion : NASA, janvier 1969. Rediffusions massives documentées depuis 1969 dans les contextes suivants : presse généraliste internationale, communication institutionnelle environnementale, campagnes ONGs, supports pédagogiques, publicité corporate (secteurs énergie, technologie, aérospatial).
+
+2.2 Indicateurs propriétaires
+
+IPI — Indice de Puissance d'Impact : 8,7 / 10 (seuil critique > 7,0) — Fort différentiel lumineux, composition déséquilibrée, unicité du point lumineux.
+KPI-M — KPI Mémorisation : 9,1 / 10 (seuil critique > 6,5) — Schéma visuel simple, fort contraste, absence de surcharge informationnelle.
+KPI-R — KPI Reconnaissance : 9,4 / 10 (seuil critique > 5,0) — Taux de reconnaissance documenté > 90% dans les populations occidentales testées.
+IMI — Indice de Malléabilité Interprétative : 7,2 / 10 (seuil critique > 6,0) — Contenu perceptif neutre, forte densité de projections sémantiques documentées.
+IFP — Indice de Fragilité Perceptive : 4,1 / 10 (seuil critique > 5,5) — Faible : aucun élément ambigu à résolution instable.
+ICI — Indice de Charge Interprétative : 6,8 / 10 (seuil critique > 7,0) — Sous le seuil critique : les projections sémantiques sont exogènes, non induites par le contenu visuel.
+
+2.3 Analyse des vecteurs de diffusion
+
+L'image présente un profil de diffusion atypique : son contenu perceptif (faible charge interprétative intrinsèque, ICI = 6,8) est dissocié de son impact documenté (IMI = 7,2, KPI-R = 9,4). Cette dissociation indique que la charge sémantique portée par l'image dans ses contextes de rediffusion est majoritairement exogène — produite par les contextes d'accompagnement textuel, les titres, les légendes, et les associations culturelles accumulées — plutôt qu'endogène au contenu visuel lui-même.
+
+Cette configuration constitue un vecteur à haut potentiel de réappropriation : le contenu perceptif de base est suffisamment neutre pour accepter des narratifs contradictoires sans résistance visuelle mesurable.
+
+
+BLOC 3 — CONTRE-NARRATIFS ET VECTEURS DE PRODUCTION
+
+3.1 Fragilités perceptives exploitables
+
+Fragilité 1 — L'indétermination scalaire : L'absence d'éléments de référence scalaire dans le champ rend la hiérarchie perceptive des deux masses (lune/terre) interchangeable par simple modification du contexte textuel d'accompagnement. Le même contenu visuel peut être cadré comme "vue depuis la Lune" ou "vue depuis un satellite artificiel" sans modification de l'image.
+
+Fragilité 2 — La neutralité chromatique de la masse terrestre : La portion ocre-brun visible de la surface terrestre ne permet pas d'identification géographique. Cette indétermination autorise la substitution symbolique de la référence géographique par l'accompagnement textuel.
+
+Fragilité 3 — Le déséquilibre compositionnel non résolu : La tension perceptive identifiée (cf. 1.2) peut être orientée narrativement dans deux directions opposées — vers une lecture de "fragilité" ou vers une lecture de "singularité" — selon le cadrage sémantique externe.
+
+3.2 Recommandations de contre-narratif
+
+Trois axes de contre-narratif sont techniquement recevables sur la base du contenu perceptif analysé :
+
+Axe A (déconstruction de l'unicité) : Mettre en avant la reproductibilité du point de vue (tout objet en orbite lunaire produit un champ visuel analogue) pour neutraliser l'effet de singularité événementielle.
+
+Axe B (réorientation de l'ancrage) : Travailler sur la masse lunaire inférieure comme sujet principal plutôt que comme fond, en modifiant les légendes et contextes d'exposition.
+
+Axe C (fragmentation) : Recadrage serré sur la zone de jonction ombre/lumière de la masse terrestre pour produire un objet visuel de charge interprétative maximale (ICI projeté > 8,5).
