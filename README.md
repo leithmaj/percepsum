@@ -40,7 +40,7 @@ Source report
 
 | Layer | Technology |
 |-------|-----------|
-| LLM | Gemini 2.0 Flash |
+| LLM | Gemini 3.0 Flash |
 | Embeddings | sentence-transformers (all-MiniLM-L6-v2) |
 | Vector store | FAISS (in-memory) |
 | NLI model | cross-encoder/nli-MiniLM2-L6-H768 |
@@ -48,12 +48,14 @@ Source report
 | Infra | Docker + docker-compose |
 
 ## Project structure
+```text
 percepsum/
 ├── notebooks/      # Step-by-step exploration (01 → 05)
 ├── percepsum/      # Core Python package
 ├── data/           # Sample reports
 ├── api/            # FastAPI app
 └── tests/
+```
 
 ## Quickstart
 
