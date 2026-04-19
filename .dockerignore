@@ -1,0 +1,14 @@
+.env
+.git/
+.venv/
+venv/
+__pycache__/
+*.pyc
+notebooks/
+tests/
+*.ipynb
+.DS_Store
+data/faiss_index/
+data/chunks.json
+data/summaries.json
+data/neutrality_scores.json
