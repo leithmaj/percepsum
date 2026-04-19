@@ -1,24 +1,31 @@
 # PercepSum
 
-**Pipeline de résumé adaptatif pour rapports d'instruction perceptive Lynx_Argos.**
+**Adaptive summarization pipeline for dense analytical reports.**
 
-Développé dans le cadre d'une candidature chez MuseIA — deeptech française
-d'intelligence perceptive augmentée par l'IA.
+Dense analytical reports are rigorous by design — but that same density
+creates a transmission problem. A strategic decision-maker, a creative
+director, and a defense analyst need different signals from the same
+document. Generic summarization loses this distinction.
 
-## Problème adressé
+PercepSum routes each report through profile-specific prompting and
+measures whether the LLM stayed faithful to the source — or drifted
+into narrative interpretation not present in the original.
 
-Les rapports d'instruction perceptive produits par Lynx_Argos sont denses et
-rigoureux. PercepSum les condense automatiquement en 3 formats actionnables
-selon le profil du destinataire, tout en mesurant la neutralité sémantique
-du résumé produit (absence de sur-interprétation LLM).
+---
 
-## Profils supportés
+## What it does
 
-| Profil | Focus |
-|--------|-------|
-| `décideur` | Risques, KPIs d'alerte, arbitrages |
-| `créatif` | Tensions perceptives, ambiguïtés, sous-performance |
-| `analyste` | Fragilités perceptives, vecteurs d'influence |
+Takes a dense perceptive instruction report and automatically produces
+three condensed, actionable summaries tailored to different reader
+profiles, alongside a semantic neutrality score for each output.
+
+## Profiles
+
+| Profile | Focus |
+|---------|-------|
+| `decision_maker` | Risk indicators, threshold alerts, decision pivots |
+| `creative` | Unresolved perceptive tensions, ambiguities, underperformance |
+| `analyst` | Perceptive fragilities, influence vectors, exploitable weaknesses |
 
 ## Architecture
 Source report
@@ -36,16 +43,16 @@ Source report
 | LLM | Gemini 2.0 Flash |
 | Embeddings | sentence-transformers (all-MiniLM-L6-v2) |
 | Vector store | FAISS (in-memory) |
-| NLI model | cross-encoder/nli-deberta-v3-small |
+| NLI model | cross-encoder/nli-MiniLM2-L6-H768 |
 | API | FastAPI + Uvicorn |
 | Infra | Docker + docker-compose |
 
 ## Project structure
 percepsum/
-├── notebooks/          # Step-by-step exploration (01 → 05)
-├── percepsum/          # Core Python package
-├── data/               # Sample reports
-├── api/                # FastAPI app
+├── notebooks/      # Step-by-step exploration (01 → 05)
+├── percepsum/      # Core Python package
+├── data/           # Sample reports
+├── api/            # FastAPI app
 └── tests/
 
 ## Quickstart
@@ -76,10 +83,10 @@ uvicorn api.main:app --reload
 
 ## On LLM limitations and the Bayesian path
 
-A core output of this project is a structured analysis of where LLMs fail
-at neutral summarization — hallucination, narrative bias, overconfidence —
-and why Bayesian inference offers a more principled direction for
-perceptive uncertainty modeling at horizon 2027.
+A core output of this project is a structured analysis of where LLMs
+fail at neutral summarization — hallucination, narrative bias,
+overconfidence — and why Bayesian inference offers a more principled
+direction for perceptive uncertainty modeling at horizon 2027.
 
 See `notebooks/04_neutrality_eval.ipynb` for the full argument.
 
